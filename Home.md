@@ -14,6 +14,8 @@ Denna Wiki tillsammans med issues för GitHub repot samlar frågor och svar som 
 
 [Kursens FAQ](FAQ) innehåller en översikt till vanliga frågor och svar.
 
+I issuen "[Forum fasas ut till förmån för issues och Wiki](https://github.com/dbwebb-se/oophp/issues/27)" kan du läsa lite om tankarna bakom strukturen.
+
 
 
 Forum
