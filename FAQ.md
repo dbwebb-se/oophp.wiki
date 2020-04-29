@@ -2,6 +2,12 @@ Vanliga frågor och svar, sparas här för enklare access.
 
 
 
+### Allmänt
+
+* [Installera senaste versionen av PHP på Debian och Windows WSL](https://github.com/dbwebb-se/oophp/issues/28)
+
+
+
 ### Kmom01
 
 * [`make theme` kopierar inte över css-filerna från `theme/`](https://github.com/dbwebb-se/oophp/issues/12)
