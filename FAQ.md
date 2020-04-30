@@ -34,5 +34,6 @@ Vanliga frågor och svar, sparas här för enklare access.
 
 ### Kmom04
 
+* [Hur namnger man metoder i controller-klassen?](https://github.com/dbwebb-se/oophp/issues/29)
 * [Make test ger felmeddelande "file_put_contents(/.../anax/Anax_Content-FileBasedContent#index): failed to open stream: Permission denied"](https://github.com/dbwebb-se/oophp/issues/25)
 * [Testa kontroller ger fel när tjänsten request initieras i service container "Trying to access array offset on value of type bool"](https://github.com/dbwebb-se/oophp/issues/24)
